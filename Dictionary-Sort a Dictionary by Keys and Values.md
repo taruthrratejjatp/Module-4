@@ -52,4 +52,7 @@ Sorted by keys: {'apple': 'red', 'banana': 'yellow', 'cherry': 'crimson', 'mango
 Sorted by values: {'cherry': 'crimson', 'mango': 'green', 'apple': 'red', 'banana': 'yellow'}
 ```
 ## Result
-
+write a Python program that sorts a dictionary's:
+- Keys in alphabetical order
+- Values in alphabetical order
+is successfully completed
